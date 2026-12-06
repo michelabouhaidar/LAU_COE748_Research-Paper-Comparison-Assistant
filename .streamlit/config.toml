@@ -1,0 +1,19 @@
+[client]
+# Hide the Deploy button and the developer menu (Rerun, Record screen, ...).
+toolbarMode = "minimal"
+
+[server]
+# Do not hot-reload source files: a reload replaces the model classes while the
+# cached graph and in-memory conversations still hold the old ones. Restart instead.
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#2b5a83"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6f8"
+textColor = "#1d2733"
+font = "sans serif"

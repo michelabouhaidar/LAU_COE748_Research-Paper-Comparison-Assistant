@@ -1,0 +1,10 @@
+langchain==1.5.2
+langgraph==1.2.24
+langchain-google-genai==4.5.2
+chromadb==1.5.9
+langchain-chroma==1.1.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+python-dotenv==1.2.4
+pymupdf==2.1
+streamlit==1.67.0
